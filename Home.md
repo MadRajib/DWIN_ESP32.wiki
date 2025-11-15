@@ -11,3 +11,9 @@ Welcome to the DWIN_ESP32 wiki!
 > 🔲 Fetching printer data and rending in status screen in the display. \
 > 🔲 Reading rotary encoder in ESP32. \
 > 🔲 Menu navigation using rotary encoder input. \
+
+## Documentation TODOs:
+> ✅ Intialisation sequence diagram. \
+> ✅ Wifi Synchronisation and data fetch sequence diagram. \
+> 🔲 Display Handshake seq diagram. \
+> 🔲 Display drawing rendering lib seq diagram. \
