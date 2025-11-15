@@ -2,7 +2,7 @@ Welcome to the DWIN_ESP32 wiki!
 
 ⚠️ Note: The project is still in developement phase ⚠️
 
-### Current Developement todos:
+## Current Developement todos
 
 > ✅ Communication handling with DWIN display using ESP32. \
 > ✅ Drawing text, shapes, icon via cmds using ESP32. \
