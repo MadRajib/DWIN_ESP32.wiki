@@ -1,36 +1,38 @@
 Current Project Structure Details
 
+```bash
 DWIN_ESP32
 ├── CMakeLists.txt
 ├── README.MD
 ├── platformio.ini
 ├── src
 │   ├── CMakeLists.txt
-│   ├── commands.c
+│   ├── commands.c                    // Custom commands for serial prompt feature 
 │   ├── commands.h
-│   ├── device_config.c
+│   ├── device_config.c               // APIS to save and load data from nvs storage
 │   ├── device_config.h
-│   ├── display
-│   │   ├── dwin.c
+│   ├── display                       // Display driver code 
+│   │   ├── dwin.c                    // Low level apis to communicated with the display via UART
 │   │   ├── dwin.h
-│   │   ├── dwin_lcd.c
+│   │   ├── dwin_lcd.c                // UI managmenet code and APIs for upper layer
 │   │   └── dwin_lcd.h
 │   ├── main.c
-│   ├── networking
+│   ├── networking                    // Wifi connection/disconnect apis; Rest APIS to fetch data from endpoints 
 │   │   ├── net.c
 │   │   ├── net.h
 │   │   ├── wifi_config.c
 │   │   └── wifi_config.h
-│   ├── printer_base.c
-│   ├── printer_base.h
-│   ├── printers
+│   ├── printer_base.c                 // Printer update and fetch tasks 
+│   ├── printer_base.h                 
+│   ├── printers                       // Dir to add custom printers
 │   │   ├── klipper_printer.c
-│   │   ├── printer_data.h
-│   │   └── printer_driver_base.h
-│   ├── serial_prompt.h
-│   └── utils
+│   │   ├── printer_data.h             // Wraper new printers have to include
+│   │   └── printer_driver_base.h      // APIS that printers have to implement
+│   ├── serial_prompt.h                // Enables serial command prompt
+│   └── utils                          // Contains helper function and macros
 │       ├── language_en.h
-│       ├── utils.c
+│       ├── utils.c                    // Contains JSON parser fucntions
 │       └── utils.h
 └── test
     └── README
+```
