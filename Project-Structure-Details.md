@@ -16,7 +16,7 @@ DWIN_ESP32
 │   │   ├── dwin.h
 │   │   ├── dwin_lcd.c                // UI managmenet code and APIs for upper layer
 │   │   └── dwin_lcd.h
-│   ├── main.c
+│   ├── main.c                        // Main function; start of the firmware
 │   ├── networking                    // Wifi connection/disconnect apis; Rest APIS to fetch data from endpoints 
 │   │   ├── net.c
 │   │   ├── net.h
