@@ -19,4 +19,5 @@ Welcome to the DWIN_ESP32 wiki!
 > ✅ Wifi Synchronisation and data fetch sequence diagram. \
 > ✅ Display Handshake seq diagram. \
 > ✅ Rendering Basic elements like ints, strings, icon and rectangle apis seq diagram. \
-> 🔲 Display drawing rendering lib seq diagram.
+> 🔲 Display drawing rendering lib seq diagram. \
+> 🔲 How to add new printer support.
