@@ -2,7 +2,7 @@ Welcome to the DWIN_ESP32 wiki!
 
 ⚠️ Note: The project is still in developement phase ⚠️
 
-<img src="https://github.com/MadRajib/DWIN_ESP32/blob/main/docs/display_2.jpg" width="30%">
+<img src="https://github.com/MadRajib/DWIN_ESP32/blob/main/assets/imgs/display_2.jpg" width="30%">
 
 ## Current Developement todos
 
