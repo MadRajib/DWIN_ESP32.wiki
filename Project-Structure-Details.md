@@ -5,6 +5,12 @@ DWIN_ESP32
 ├── CMakeLists.txt
 ├── README.MD
 ├── platformio.ini
+├── asserts
+│   └──  imgs                         // Contains images
+├── docs
+│   ├── diagrams                     // diagrams for code flow
+│   │   ├── src                      // plantuml seq diagrams
+│   │   └── out                      // svg images
 ├── src
 │   ├── CMakeLists.txt
 │   ├── commands.c                    // Custom commands for serial prompt feature 
